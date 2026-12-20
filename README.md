@@ -291,4 +291,4 @@ server 重启后的 headless 恢复行为随 herdr 版本不同，两版都实�
 
 ## 许可
 
-Apache-2.0。herdr 自 0.8.0 起同为 Apache-2.0（之前为 AGPL-3.0-or-later），交互仍只经 CLI/socket，不链接其代码。
+[MITNC-1.0](LICENSE)（`LicenseRef-MITNC-1.0`，MIT + NO CLAUDE License）。与 herdr 的交互只经 CLI/socket，不链接其代码。

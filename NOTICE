@@ -1,6 +1,6 @@
 Herdgent
-Copyright 2026 gejiliang
+Copyright (c) 2026 gejiliang
 
-本项目采用 Apache-2.0，理由是可以合法吸收 omnigent（Databricks, Apache-2.0）的实现思路与代码。
-herdr 自 0.8.0 起同为 Apache-2.0（0.8.0 之前为 AGPL-3.0-or-later）；即便在 AGPL 时期，herdgent 也只通过
-CLI / socket 与 herdr 交互、不链接其代码，不构成衍生作品。
+本项目现采用 MITNC-1.0（MIT + NO CLAUDE License，SPDX: LicenseRef-MITNC-1.0），详见 LICENSE。
+omnigent（Databricks, Apache-2.0）仅作设计参照，不搬运其代码。
+herdr 仅通过 CLI / socket 交互、不链接其代码，不构成衍生作品。
